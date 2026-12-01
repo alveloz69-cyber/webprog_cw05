@@ -1,0 +1,52 @@
+body {
+    font-size: 16px;
+    background: #f9f9f9;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+h2 {
+    text-align: center;
+    text-decoration: underline;
+}
+form, #output {
+    width: 300px;
+    background: #fff;
+    padding: 15px 40px 30px;
+    border: 1px solid #ccc;
+    margin: 30px auto 0;
+    border-radius: 5px;
+}
+#output { padding-bottom: 15px; }
+#output:empty { display: none; }
+#output h3 { margin-top: 0; text-align: center; }
+#output p { margin: 6px 0; }
+
+label { display: block; margin-bottom: 5px; }
+input[type="text"] {
+    border: 1px solid #ccc;
+    padding: 10px;
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 2px;
+}
+.row { padding-bottom: 10px; }
+
+/* red message above the field; min-height keeps layout from jumping */
+.error { color: red; font-size: 90%; min-height: 1.2em; }
+
+/* class added by DOM operations to flag a bad field */
+input.invalid { border: 2px solid red; background: #fff0f0; }
+
+input[type="button"] {
+    font-size: 110%;
+    background: #006dcc;
+    border: 1px solid #016BC1;
+    box-shadow: 0 3px 0 #0165b6;
+    color: #fff;
+    padding: 10px;
+    width: 100%;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 2px;
+}
+input[type="button"]:hover { background: #0165b6; }

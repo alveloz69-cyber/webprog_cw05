@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>JS Form Validation</title>
+<link rel="stylesheet" href="style.css">
+<script src="validation.js"></script>
+</head>
+<body>
+
+<form id="addForm" name="addForm" onsubmit="return false;" novalidate>
+    <h2>Add a Student</h2>
+
+    <div class="row">
+        <label for="userId">ID</label>
+        <!-- error text sits ABOVE the field -->
+        <div class="error" id="idErr"></div>
+        <input type="text" id="userId" name="userId">
+    </div>
+
+    <div class="row">
+        <label for="firstName">First Name</label>
+        <div class="error" id="firstErr"></div>
+        <input type="text" id="firstName" name="firstName">
+    </div>
+
+    <div class="row">
+        <label for="lastName">Last Name</label>
+        <div class="error" id="lastErr"></div>
+        <input type="text" id="lastName" name="lastName">
+    </div>
+
+    <div class="row">
+        <input type="button" id="addBtn" value="Add" onclick="validateForm()">
+    </div>
+</form>
+
+<!-- Success output: replaced (not appended) on every successful Add -->
+<div id="output"></div>
+
+</body>
+</html>
